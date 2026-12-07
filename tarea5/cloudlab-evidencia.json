@@ -1,0 +1,94 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "id": "mxdpkdq9mr2qhl",
+      "web": false,
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "Portal Empresarial",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxdpojt6nmninu",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Ana Garcia",
+      "email": "anag@almacenes.com",
+      "license": "Business Basic",
+      "id": "mxdpzkplz0f2h0",
+      "mfa": true
+    }
+  ],
+  "answers": {},
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 14:26:43",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 14:26:35",
+      "msg": "user-license · Ana Garcia"
+    },
+    {
+      "time": "7/12/2026, 14:25:44",
+      "msg": "user-mfa · Ana Garcia"
+    },
+    {
+      "time": "7/12/2026, 14:25:37",
+      "msg": "Usuario creado: Ana Garcia"
+    },
+    {
+      "time": "7/12/2026, 14:17:41",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 14:17:34",
+      "msg": "app-https · Portal Empresarial"
+    },
+    {
+      "time": "7/12/2026, 14:17:03",
+      "msg": "Despliegue simulado: Portal Empresarial"
+    },
+    {
+      "time": "7/12/2026, 14:14:59",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 14:14:48",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:45",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:39",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:36",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:13:48",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
